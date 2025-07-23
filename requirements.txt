@@ -1,0 +1,9 @@
+pandas==2.2.3
+rdkit==2024.3.2
+anthropic==0.39.0
+openai==1.55.0
+requests==2.32.3
+admet-ai==1.0.0
+transformers==4.49.0.dev0
+torch==2.7.1+cu118
+tqdm==4.64.1

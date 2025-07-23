@@ -1,0 +1,10 @@
+*.out
+*.err
+*.zip
+checkpoints/*.pt
+saved_model/*.*
+**/__pycache__
+*.pyc
+prepare_data/*.*
+test
+test_dataset
