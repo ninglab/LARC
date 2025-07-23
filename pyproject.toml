@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "larc"
-version = "0.1.0"
+version = "0.1.0rc1"
 description = "Agentically constrained retrosynthesis"
 authors = ["Frazier N. Baker <baker.3239@buckeyemail.osu.edu>"]
 license = "All rights reserved"
