@@ -45,10 +45,12 @@ To use Claude as a base LLM, you will need a funded Anthropic API account.
 
 2. Launch the User Interface
 
-With Docker:
-```docker run -p 8501:8501 -d frazierbaker/larc```
+**With Docker:**
+```
+docker run -p 8501:8501 -d frazierbaker/larc
+```
 
-Without Docker:
+**Without Docker:**
 ```
 cd ./planners/MEEA && streamlit run app.py
 ```
