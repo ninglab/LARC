@@ -1,0 +1,170 @@
+[
+  {
+    "index": 1,
+    "route": "O=C(OC(C)(C)C)N1CCN(S(=O)(C)=O)CC1.ClC1=CC=C(C(OC)=O)C=C1>>O=C(OC(C)(C)C)N1CCN(S(=O)(CC(C2=CC=C(Cl)C=C2)=O)=O)CC1\nO=C(OC(C)(C)C)N1CCN(S(=O)(CC(C2=CC=C(Cl)C=C2)=O)=O)CC1>>O=C(OC(C)(C)C)N1CCN(S(=O)(C#CC2=CC=C(Cl)C=C2)=O)CC1\nO=C(OC(C)(C)C)N1CCN(S(=O)(C#CC2=CC=C(Cl)C=C2)=O)CC1>>O=S(N1CCNCC1)(C#CC2=CC=C(Cl)C=C2)=O",
+    "product": "O=S(=O)(C#Cc1ccc(Cl)cc1)N1CCNCC1",
+    "length": 3
+  },
+  {
+    "index": 2,
+    "route": "ClC1=C(C(OC)=O)NC=C1.N>>ClC2=C(C(N)=O)N(N)C=C2\nClC1=C(C(N)=O)N(N)C=C1.O=C(O)C2(NC(OC(C)(C)C)=O)CC2>>ClC3=C(C(N)=O)N(NC(C4(CC4)NC(OC(C)(C)C)=O)=O)C=C3\nClC1=C(C(N)=O)N(NC(C2(CC2)NC(OC(C)(C)C)=O)=O)C=C1>>ClC3=C4N(C=C3)N=C(C5(NC(OC(C)(C)C)=O)CC5)N=C4O",
+    "product": "CC(C)(C)OC(=O)NC1(c2nc(O)c3c(Cl)ccn3n2)CC1",
+    "length": 3
+  },
+  {
+    "index": 3,
+    "route": "NC1=C(N)C=NC(Br)=C1.CC(OCC(O)=O)=O>>BrC1=CC2=C(N=C(COC(C)=O)N2)C=N1\nCC(Br)(CO)C.CC(OC(C)=O)=O>>CC(Br)(COC(C)=O)C\nBrC1=CC2=C(N=C(COC(C)=O)N2)C=N1.CC(Br)(COC(C)=O)C>>BrC1=CC2=C(N=C(COC(C)=O)N2C(C)(COC(C)=O)C)C=N1",
+    "product": "CC(=O)OCc1nc2cnc(Br)cc2n1C(C)(C)COC(C)=O",
+    "length": 3
+  },
+  {
+    "index": 4,
+    "route": "FC1=C([N+]([O-])=O)C=C(C=C1)Br.OCCC=C>>BrC(C=C2)=CC([N+]([O-])=O)=C2OCCC=C\nBrC(C=C1)=CC([N+]([O-])=O)=C1OCCC=C>>BrC(C=C2)=CC(N)=C2OCCC=C\nBrC(C=C1)=CC(N)=C1OCCC=C.CCOC(C(C(C)=O)Cl)=O>>BrC(C=C2)=CC(N/N=C(C(OCC)=O)/Cl)=C2OCCC=C\nBrC(C=C1)=CC(N/N=C(C(OCC)=O)/Cl)=C1OCCC=C>>O=C(OCC)C2=NN3C4=CC(Br)=CC=C4OCCC3=C2\nO=C(OCC)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1.N>>O=C(N)C4=NN5C6=CC(Br)=CC=C6OCCC5=C4\nO=C(N)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1.COC(N(C)C)OC>>O=C(/N=C/N(C)C)C4=NN5C6=CC(Br)=CC=C6OCCC5=C4\nO=C(/N=C/N(C)C)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1.NNCC(F)(F)F>>BrC4=CC=C(OCCC5=CC(C6=NC=NN6CC(F)(F)F)=NN75)C7=C4\nBrC1=CC=C(OCCC2=CC(C3=NC=NN3CC(F)(F)F)=NN42)C4=C1.O=C(OC(C)(C)C)N5CC=C(B6OC(C)(C)C(C)(C)O6)CC5>>O=C(OC(C)(C)C)N(CC7)CC=C7C8=CC=C(OCCC9=CC(C%10=NC=NN%10CC(F)(F)F)=NN%119)C%11=C8\nO=C(OC(C)(C)C)N(CC1)CC=C1C2=CC=C(OCCC3=CC(C4=NC=NN4CC(F)(F)F)=NN53)C5=C2>>O=C(OC(C)(C)C)N(CC6)CCC6C7=CC=C(OCCC8=CC(C9=NC=NN9CC(F)(F)F)=NN%108)C%10=C7\nO=C(OC(C)(C)C)N(CC1)CCC1C2=CC=C(OCCC3=CC(C4=NC=NN4CC(F)(F)F)=NN53)C5=C2>>FC(CN6N=CN=C6C7=NN8C9=CC(C%10CCNCC%10)=CC=C9OCCC8=C7)(F)F",
+    "product": "FC(F)(F)Cn1ncnc1-c1cc2n(n1)-c1cc(C3CCNCC3)ccc1OCC2",
+    "length": 10
+  },
+  {
+    "index": 5,
+    "route": "[H][C@](NC(OC(C)(C)C)=O)(C(O)=O)CC1=CC=C(C=C1)Br.O=C(OC(C)(O2)C)CC2=O>>CC(C)(OC(N[C@H](CC3=CC=C(C=C3)Br)CC4C(OC(C)(OC4=O)C)=O)=O)C\nCC(C)(OC(N[C@H](CC1=CC=C(C=C1)Br)CC2C(OC(C)(OC2=O)C)=O)=O)C>>CC(C)(OC(N3[C@@H](CCC3=O)CC4=CC=C(C=C4)Br)=O)C\nCC(C)(OC(N1[C@@H](CCC1=O)CC2=CC=C(C=C2)Br)=O)C.OB(C3=CC=CC=C3)O>>CC(C)(OC(N4[C@@H](CCC4=O)CC5=CC=C(C=C5)C6=CC=CC=C6)=O)C\nO=C1N(C(OC(C)(C)C)=O)[C@H](CC(C=C2)=CC=C2C3=CC=CC=C3)CC1.C=[N+](C)C.[I-]>>O=C4N(C(OC(C)(C)C)=O)[C@H](CC(C=C5)=CC=C5C6=CC=CC=C6)CC4CN(C)C\nO=C1N(C(OC(C)(C)C)=O)[C@H](CC(C=C2)=CC=C2C3=CC=CC=C3)CC1CN(C)C>>O=C4N(C(OC(C)(C)C)=O)[C@H](CC(C=C5)=CC=C5C6=CC=CC=C6)CC4=C\nO=C1N(C(OC(C)(C)C)=O)[C@H](CC(C=C2)=CC=C2C3=CC=CC=C3)CC1=C>>CC(C)(OC(N[C@H](CC4=CC=C(C5=CC=CC=C5)C=C4)CC(C(O)=O)=C)=O)C\n",
+    "product": "C=C(C[C@@H](Cc1ccc(-c2ccccc2)cc1)NC(=O)OC(C)(C)C)C(=O)O",
+    "length": 7
+  },
+  {
+    "index": 6,
+    "route": "COC1=C(OCCN)C=C(N=CC=C2OC3=CC(C)=C(C)N=C3C4=CC=CC(C)=N4)C2=C1.OCCCl>>COC5=C(OCCNCCO)C=C(N=CC=C6OC7=CC(C)=C(C)N=C7C8=CC=CC(C)=N8)C6=C5\nCOC1=C(O)C=C(N=CC=C2OC3=CC(C)=C(C)N=C3C4=CC=CC(C)=N4)C2=C1>>COC5=C(OCCN)C=C(N=CC=C6OC7=CC(C)=C(C)N=C7C8=CC=CC(C)=N8)C6=C5\nCOC1=C(OCC2=CC=CC=C2)C=C(N=CC=C3OC4=CC(C)=C(C)N=C4C5=CC=CC(C)=N5)C3=C1>>COC6=C(O)C=C(N=CC=C7OC8=CC(C)=C(C)N=C8C9=CC=CC(C)=N9)C7=C6\nClC1=CC=NC2=CC(OCC3=CC=CC=C3)=C(OC)C=C21.OC4=CC(C)=C(C)N=C4C5=CC=CC(C)=N5>>COC6=C(OCC7=CC=CC=C7)C=C(N=CC=C8OC9=CC(C)=C(C)N=C9C%10=CC=CC(C)=N%10)C8=C6\nO=C(C1=CC(C)=C(C)O1)C2=NC(C)=CC=C2>>OC3=CC(C)=C(C)N=C3C4=CC=CC(C)=N4\nN#CC1=NC(C)=CC=C1.CC2=C(C)C=CO2>>O=C(C3=CC(C)=C(C)O3)C4=NC(C)=CC=C4",
+    "product": "COc1cc2c(Oc3cc(C)c(C)nc3-c3cccc(C)n3)ccnc2cc1OCCNCCO",
+    "length": 6
+  },
+  {
+    "index": 7,
+    "route": "CC(/C=C(C)\\C(F)(F)F)=O.CCOC(CC(C)=O)=O>>CC1=CC(CC(C(F)(F)F)(C)C1)=O\nCC1=CC(CC(C(F)(F)F)(C)C1)=O.O=[Mn](=O)([O-])=O.[K+]>>CC1=CC(CC(C(F)(F)F)(C)C1=O)=O\nCC1=CC(CC(C(F)(F)F)(C)C1=O)=O.CC(O)C(O)C>>CC1=CC2(OC(C)C(C)O2)CC(C(F)(F)F)(C)C1=O\nCC1=CC2(OC(C)C(C)O2)CC(C(F)(F)F)(C)C1=O.C#C[CH2-].[Li+]>>CC1=CC2(OC(C)C(C)O2)CC(C(F)(F)F)(C)C1(C#C)O.C",
+    "product": "C#CC1(O)C(C)=CC2(CC1(C)C(F)(F)F)OC(C)C(C)O2",
+    "length": 4
+  },
+  {
+    "index": 8,
+    "route": "O=C(OC)C1=CC=C(S)C(N)=C1.ClC2=C(Cl)N=CC=N2>>COC(C3=CC=C4C(NC5=NC=CN=C5S4)=C3)=O\nCOC(C1=CC=C2C(NC3=NC=CN=C3S2)=C1)=O.[Li][AlH2]>>OCC4=CC=C5C(NC6=NC=CN=C6S5)=C4\nOCC1=CC=C2C(NC3=NC=CN=C3S2)=C1.CS(=O)(Cl)=O>>ClCC4=CC=C5C(NC6=NC=CN=C6S5)=C4",
+    "product": "ClCc1ccc2c(c1)Nc1nccnc1S2",
+    "length": 3
+  },
+  {
+    "index": 9,
+    "route": "OC1=C(C=C(C=C1)Br)C=O.ClCC(C=P(C2=CC=CC=C2)(C3=CC=CC=C3)C4=CC=CC=C4)=O>>BrC5=CC6=C(C=C5)OCC(C=C6)=O\nBrC1=CC2=C(C=C1)OCC(C=C2)=O.[C]=O.CO>>O=C(C=C3)COC(C=C4)=C3C=C4C(OC)=O\nO=C(C=C1)COC(C=C2)=C1C=C2C(OC)=O.BrC(Cl)(Cl)Cl>>O=C(OC)C3=CC4=C(C=C3)OC/C(C=C4)=C(Cl)\\Cl",
+    "product": "COC(=O)c1ccc2c(c1)C=CC(=C(Cl)Cl)CO2",
+    "length": 3
+  },
+  {
+    "index": 10,
+    "route": "ClC1=C([N+]([O-])=O)C=NC2=C1SC=C2.N[C@@H]3CC[C@@H](CO)CC3>>OC[C@@H]4CC[C@@H](NC5=C([N+]([O-])=O)C=NC6=C5SC=C6)CC4\nOC[C@@H]1CC[C@@H](NC2=C([N+]([O-])=O)C=NC3=C2SC=C3)CC1>>NC4=C(N[C@@H]5CC[C@H](CC5)CO)C6=C(C=CS6)N=C4\nNC1=C(N[C@@H]2CC[C@H](CC2)CO)C3=C(C=CS3)N=C1.O=C(O)[C@@H](C)O>>OC[C@@H]4CC[C@@H](N(C([C@@H](C)O)=N5)C6=C5C=NC7=C6SC=C7)CC4",
+    "product": "C[C@@H](O)c1nc2cnc3ccsc3c2n1[C@H]1CC[C@H](CO)CC1",
+    "length": 3
+  },
+  {
+    "index": 11,
+    "route": "O/N=C(C1=CC=CC=C1)\\C#N.CC(C)(OC(NC2=CC=CC(CCl)=N2)=O)C>>N#C/C(C3=CC=CC=C3)=N\\OCC4=CC=CC(NC(OC(C)(C)C)=O)=N4\nN#C/C(C1=CC=CC=C1)=N\\OCC2=CC=CC(NC(OC(C)(C)C)=O)=N2.CNO>>CN(C(/C(C3=CC=CC=C3)=N\\OCC4=CC=CC(NC(OC(C)(C)C)=O)=N4)=N)O\nCN(C(/C(C1=CC=CC=C1)=N\\OCC2=CC=CC(NC(OC(C)(C)C)=O)=N2)=N)O.O=C(N3C=CN=C3)N4C=CN=C4>>CN5OC(N=C5/C(C6=CC=CC=C6)=N\\OCC7=CC=CC(NC(OC(C)(C)C)=O)=N7)=O\nCN1OC(N=C1/C(C2=CC=CC=C2)=N\\OCC3=CC=CC(NC(OC(C)(C)C)=O)=N3)=O>>CN4OC(N=C4/C(C5=CC=CC=C5)=N\\OCC6=CC=CC(N)=N6)=O",
+    "product": "Cn1oc(=O)nc1/C(=N\\\\OCc1cccc(N)n1)c1ccccc1",
+    "length": 4
+  },
+  {
+    "index": 12,
+    "route": "ClC1=CC(Br)=NC=C1[N+]([O-])=O.NC(C)(C)C(OC)=O>>BrC2=NC=C([N+]([O-])=O)C(NC(C)(C)C(OC)=O)=C2\nBrC1=NC=C([N+]([O-])=O)C(NC(C)(C)C(OC)=O)=C1>>NC2=CN=C(Br)C=C2NC(C)(C)C(OC)=O\nNC1=CN=C(Br)C=C1NC(C)(C)C(OC)=O.O=C(O)CO>>BrC2=NC=C3C(N(C(C)(C)C(OC)=O)C(CO)=N3)=C2\nBrC1=NC=C2C(N(C(C)(C)C(OC)=O)C(CO)=N2)=C1>>BrC3=NC=C4C(N(C(C)(C)CO)C(CO)=N4)=C3",
+    "product": "CC(C)(CO)n1c(CO)nc2cnc(Br)cc21",
+    "length": 4
+  },
+  {
+    "index": 13,
+    "route": "CCOC(CC(C)=O)=O.CC(/C=C(C)\\C(F)(F)F)=O>>O=C1C=C(C)CC(C)(C(F)(F)F)C1\nO=C1C=C(C)CC(C)(C(F)(F)F)C1>>O=C(CC2(C(F)(F)F)C)C=C(C)C2=O\nO=C(CC1(C(F)(F)F)C)C=C(C)C1=O.OC(C)C(O)C>>CC2OC(C=C3C)(OC2C)CC(C)(C(F)(F)F)C3=O\nCC1OC(C=C2C)(OC1C)CC(C)(C(F)(F)F)C2=O.C#C[Mg]Br>>CC3OC4(OC3C)CC(C)(C(F)(F)F)C(O)(C#C)C(C)=C4\nCC1OC2(OC1C)CC(C)(C(F)(F)F)C(O)(C#C)C(C)=C2.CCCC[SnH](CCCC)CCCC>>CC3OC4(OC3C)CC(C)(C(F)(F)F)C(O)(/C=C/[Sn](CCCC)(CCCC)CCCC)C(C)=C4",
+    "product": "CCCC[Sn](/C=C/C1(O)C(C)=CC2(CC1(C)C(F)(F)F)OC(C)C(C)O2)(CCCC)CCCC",
+    "length": 5
+  },
+  {
+    "index": 14,
+    "route": "CN1C=CC2=CC(C#N)=CC=C21.C=CC(OC)=O>>CN3C(/C=C/C(OC)=O)=CC4=CC(C#N)=CC=C43\nCN1C(/C=C/C(OC)=O)=CC2=CC(C#N)=CC=C21.[H][H]>>CN3C(CCC(OC)=O)=CC4=CC(C#N)=CC=C43\nCN1C(CCC(OC)=O)=CC2=CC(C#N)=CC=C21.NO>>CN3C(CCC(OC)=O)=CC4=CC(/C(N)=N/O)=CC=C43\nCN1C(CCC(OC)=O)=CC2=CC(/C(N)=N/O)=CC=C21.O=C(C3=CC(Cl)=C(OC(C)C)C=C3)O>>CN4C(CCC(OC)=O)=CC5=CC(C6=NOC(C7=CC(Cl)=C(OC(C)C)C=C7)=N6)=CC=C54",
+    "product": "COC(=O)CCc1cc2cc(-c3noc(-c4ccc(OC(C)C)c(Cl)c4)n3)ccc2n1C",
+    "length": 4
+  },
+  {
+    "index": 15,
+    "route": "FC1=C([N+]([O-])=O)C=C(C=C1)Br.OCCC=C>>BrC(C=C2)=CC([N+]([O-])=O)=C2OCCC=C\nBrC(C=C1)=CC([N+]([O-])=O)=C1OCCC=C>>BrC(C=C2)=CC(N)=C2OCCC=C\nBrC(C=C1)=CC(N)=C1OCCC=C.CCOC(C(C(C)=O)Cl)=O>>BrC(C=C2)=CC(N/N=C(C(OCC)=O)/Cl)=C2OCCC=C\nBrC(C=C1)=CC(N/N=C(C(OCC)=O)/Cl)=C1OCCC=C>>O=C(OCC)C2=NN3C4=CC(Br)=CC=C4OCCC3=C2\nO=C(OCC)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1>>O=C(N)C4=NN5C6=CC(Br)=CC=C6OCCC5=C4\nO=C(N)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1.COC(N(C)C)OC>>O=C(/N=C/N(C)C)C4=NN5C6=CC(Br)=CC=C6OCCC5=C4\nO=C(/N=C/N(C)C)C1=NN2C3=CC(Br)=CC=C3OCCC2=C1.NNCC(F)(F)F>>BrC4=CC=C(OCCC5=CC(C6=NC=NN6CC(F)(F)F)=NN75)C7=C4\nBrC1=CC=C(OCCC2=CC(C3=NC=NN3CC(F)(F)F)=NN42)C4=C1.O=C(OC(C)(C)C)N5CC=C(B6OC(C)(C)C(C)(C)O6)CC5>>O=C(OC(C)(C)C)N(CC7)CC=C7C8=CC=C(OCCC9=CC(C%10=NC=NN%10CC(F)(F)F)=NN%119)C%11=C8",
+    "product": "CC(C)(C)OC(=O)N1CC=C(c2ccc3c(c2)-n2nc(-c4ncnn4CC(F)(F)F)cc2CCO3)CC1",
+    "length": 8
+  },
+  {
+    "index": 16,
+    "route": "CC1(C(OB(C2=CCC3(OCCO3)CC2)O1)(C)C)C.BrC4=CN(COCC[Si](C)(C)C)N=C4>>C[Si](CCOCN5C=C(C6=CCC7(OCCO7)CC6)C=N5)(C)C\nC[Si](CCOCN1C=C(C2=CCC3(OCCO3)CC2)C=N1)(C)C.[H][H]>>C[Si](CCOCN4C=C(C5CCC6(OCCO6)CC5)C=N4)(C)C\nC[Si](CCOCN1C=C(C2CCC3(OCCO3)CC2)C=N1)(C)C>>O=C4CCC(C5=CN(COCC[Si](C)(C)C)N=C5)CC4\nO=C1CCC(C2=CN(COCC[Si](C)(C)C)N=C2)CC1.O=C(OCC)C=[N+]=[N-]>>OC3(C(C(OCC)=O)=[N+]=[N-])CCC(C4=CN(COCC[Si](C)(C)C)N=C4)CC3\nOC1(C(C(OCC)=O)=[N+]=[N-])CCC(C2=CN(COCC[Si](C)(C)C)N=C2)CC1>>O=C(OCC)C3=NNC4=C3CCC(C5=CN(COCC[Si](C)(C)C)N=C5)C4\nO=C(OCC)C1=NNC2=C1CCC(C3=CN(COCC[Si](C)(C)C)N=C3)C2.ClCOCC[Si](C)(C)C>>O=C(OCC)C4=NN(COCC[Si](C)(C)C)C5=C4CCC(C6=CN(COCC[Si](C)(C)C)N=C6)C5\nO=C(OCC)C1=NN(COCC[Si](C)(C)C)C2=C1CCC(C3=CN(COCC[Si](C)(C)C)N=C3)C2>>OC(C4=NN(COCC[Si](C)(C)C)C5=C4CCC(C6=CN(COCC[Si](C)(C)C)N=C6)C5)=O\n",
+    "product": "C[Si](C)(C)CCOCn1cc(C2CCc3c(C(=O)O)nn(COCC[Si](C)(C)C)c3C2)cn1",
+    "length": 8
+  },
+  {
+    "index": 17,
+    "route": "C[C@@H](C1=CC=CC=C1)NCCC=C.BrCC(OCC)=O>>C[C@@H](C2=CC=CC=C2)N(CCC=C)CC(OCC)=O\nC[C@@H](C1=CC=CC=C1)N(CCC=C)CC(OCC)=O.BrCC=C>>O=C(OCC)[C@@H]2[C@H](CCC=C)CCN2[C@H](C3=CC=CC=C3)C\nO=C(OCC)[C@@H]1[C@H](CCC=C)CCN1[C@H](C2=CC=CC=C2)C>>O=C(OCC)[C@@H]3[C@H](CCC=O)CCN3[C@H](C4=CC=CC=C4)C\nO=C(OCC)[C@@H]1[C@H](CCC=O)CCN1[C@H](C2=CC=CC=C2)C.NCCC3=CC=CC=C3>>O=C(OCC)[C@@H]4[C@H](CCCNCCC5=CC=CC=C5)CCN4[C@H](C6=CC=CC=C6)C\nO=C(OCC)[C@@H]1[C@H](CCCNCCC2=CC=CC=C2)CCN1[C@H](C3=CC=CC=C3)C>>OC([C@@H]4[C@H](CCCNCCC5=CC=CC=C5)CCN4[C@H](C6=CC=CC=C6)C)=O\nOC([C@@H]1[C@H](CCCNCCC2=CC=CC=C2)CCN1[C@H](C3=CC=CC=C3)C)=O>>O=C4[C@@H]5[C@@H](CCN5)CCCN4CCC6=CC=CC=C6\nO=C1[C@@H]2[C@@H](CCN2)CCCN1CCC3=CC=CC=C3.O=C(O)OCC4=CC=CC=C4>>O=C5[C@@H]6[C@@H](CCN6C(OCC7=CC=CC=C7)=O)CCCN5CCC8=CC=CC=C8",
+    "product": "O=C(OCc1ccccc1)N1CC[C@H]2CCCN(CCc3ccccc3)C[C@H]21",
+    "length": 7
+  },
+  {
+    "index": 18,
+    "route": "O/N=C(C#N)/C1=CC=CC=C1.O=C(OC(C)(C)C)NC1=NC(CCl)=CC=C1>>O=C(OC(C)(C)C)NC1=NC(CO/N=C(C#N)/C2=CC=CC=C2)=CC=C1\nO=C(OC(C)(C)C)NC1=NC(CO/N=C(C#N)/C2=CC=CC=C2)=CC=C1.CNOC.Cl>>O=C(OC(C)(C)C)NC1=NC(CO/N=C(C(N(O)C)=N)/C2=CC=CC=C2)=CC=C1\nO=C(OC(C)(C)C)NC1=NC(CO/N=C(C(N(O)C)=N)/C2=CC=CC=C2)=CC=C1.O=C(N1C=CN=C1)N2C=CN=C2>>CN(C(/C(C1=CC=CC=C1)=N\\OCC2=CC=CC(NC(OC(C)(C)C)=O)=N2)=N3)OC3=O\nCN(C(/C(C1=CC=CC=C1)=N\\OCC2=CC=CC(NC(OC(C)(C)C)=O)=N2)=N3)OC3=O.Cl>>NC1=NC(CO/N=C(C2=NC(ON2C)=O)/C3=CC=CC=C3)=CC=C1\nNC1=NC(CO/N=C(C2=NC(ON2C)=O)/C3=CC=CC=C3)=CC=C1.ClC(OCCC1=CC=CC=C1)=O>>CN(C(/C(C1=CC=CC=C1)=N\\OCC2=CC=CC(NC(OCCC3=CC=CC=C3)=O)=N2)=N4)OC4=O",
+    "product": "Cn1oc(=O)nc1/C(=N\\\\OCc1cccc(NC(=O)OCCc2ccccc2)n1)c1ccccc1",
+    "length": 5
+  },
+  {
+    "index": 19,
+    "route": "O=C(OC)C1=C(Cl)C=CN1.O=[N+]([O-])C1=CC([N+]([O-])=O)=CC=C1ON>>O=C(OC)C1=C(Cl)C=CN1N\nO=C(OC)C1=C(Cl)C=CN1N.OC(C1(CC1)NC(OC(C)(C)C)=O)=O>>O=C(OC)C1=C(Cl)C=CN1NC(C2(CC2)NC(OC(C)(C)C)=O)=O\nO=C(OC)C1=C(Cl)C=CN1NC(C2(CC2)NC(OC(C)(C)C)=O)=O.[H]N([H])[H]>>O=C(OC(C)(C)C)NC1(CC1)C2=NN3C(C(O)=N2)=C(Cl)C=C3\nO=C(OC(C)(C)C)NC1(CC1)C2=NN3C(C(O)=N2)=C(Cl)C=C3.NCC1=NC=CC=C1>>O=C(OC(C)(C)C)NC1(CC1)C2=NN3C(C(NCC4=NC=CC=C4)=N2)=C(Cl)C=C3",
+    "product": "CC(C)(C)OC(=O)NC1(c2nc(NCc3ccccn3)c3c(Cl)ccn3n2)CC1",
+    "length": 4
+  },
+  {
+    "index": 20,
+    "route": "O=C(OC(C)(C)C)N1CCC[C@@H](C(O)=O)C1.CNOC>>O=C(OC(C)(C)C)N2CCC[C@@H](C(N(OC)C)=O)C2\nO=C(OC(C)(C)C)N1CCC[C@@H](C(N(OC)C)=O)C1.CC[Mg]Br>>O=C(OC(C)(C)C)N2CCC[C@@H](C(CC)=O)C2\nO=C(OC(C)(C)C)N1CCC[C@@H](C(CC)=O)C1>>O=C(OC(C)(C)C)N2CCC[C@@H]([C@@H](CC)O)C2\nO=C(OC(C)(C)C)N1CCC[C@@H]([C@@H](CC)O)C1.OC(C2=CC=CC=C2)=O>>O=C(OC(C)(C)C)N3CCC[C@@H]([C@@H](CC)OC(C4=CC=CC=C4)=O)C3\n",
+    "product": "CC[C@@H](OC(=O)c1ccccc1)[C@H]1CCCN(C(=O)OC(C)(C)C)C1",
+    "length": 5
+  },
+  {
+    "index": 21,
+    "route": "O=C1CCCC(C2=NC=CC=C12)=O>>O[C@@H](C3=C4C=CC=N3)CCCC4=O\nO[C@@H](C1=C2C=CC=N1)CCCC2=O.CC(C)([Si](C(C)(C)C)(OS(=O)(C(F)(F)F)=O)C(C)(C)C)C>>O=C3CCC[C@H](C4=C3C=CC=N4)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C\nO=C1CCC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C.FC3=C(C=CC=C3Br)F>>O=C4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nO=C1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.N>>N[C@H]4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nN[C@H]1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.O=C(OC(C)(C)C)OC(OC(C)(C)C)=O>>CC(C)([Si](C(C)(C)C)(O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F)C(C)(C)C)C\nCC(C)([Si](C(C)(C)C)(O[C@@H]1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F)C(C)(C)C)C>>O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F",
+    "product": "CC(C)(C)OC(=O)N[C@@H]1c2cccnc2[C@H](O)CC[C@H]1c1cccc(F)c1F",
+    "length": 6
+  },
+  {
+    "index": 22,
+    "route": "O=C1CCCC(C2=NC=CC=C12)=O>>O[C@@H](C3=C4C=CC=N3)CCCC4=O\nO[C@@H](C1=C2C=CC=N1)CCCC2=O.CC(C)([Si](C(C)(C)C)(OS(=O)(C(F)(F)F)=O)C(C)(C)C)C>>O=C3CCC[C@H](C4=C3C=CC=N4)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C\nO=C1CCC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C.FC3=C(C=CC=C3Br)F>>O=C4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nO=C1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.N>>N[C@H]4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nN[C@H]1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.O=C(OC(C)(C)C)OC(OC(C)(C)C)=O>>CC(C)([Si](C(C)(C)C)(O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F)C(C)(C)C)C\nCC(C)([Si](C(C)(C)C)(O[C@@H]1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F)C(C)(C)C)C>>O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F\nO[C@@H]1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F>>O=C4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F\nO=C1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F>>N[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F",
+    "product": "CC(C)(C)OC(=O)N[C@@H]1c2cccnc2[C@H](N)CC[C@H]1c1cccc(F)c1F",
+    "length": 8
+  },
+  {
+    "index": 23,
+    "route": "O=C1CCCC(C2=NC=CC=C12)=O>>O[C@@H](C3=C4C=CC=N3)CCCC4=O\nO[C@@H](C1=C2C=CC=N1)CCCC2=O.CC(C)([Si](C(C)(C)C)(OS(=O)(C(F)(F)F)=O)C(C)(C)C)C>>O=C3CCC[C@H](C4=C3C=CC=N4)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C\nO=C1CCC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C.FC3=C(C=CC=C3Br)F>>O=C4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nO=C1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.N>>N[C@H]4[C@@H](CC[C@H](C5=C4C=CC=N5)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C6=C(C(F)=CC=C6)F\nN[C@H]1[C@@H](CC[C@H](C2=C1C=CC=N2)O[Si](C(C)(C)C)(C(C)(C)C)C(C)(C)C)C3=C(C(F)=CC=C3)F.O=C(OC(C)(C)C)OC(OC(C)(C)C)=O>>CC(C)([Si](C(C)(C)C)(O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F)C(C)(C)C)C\nCC(C)([Si](C(C)(C)C)(O[C@@H]1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F)C(C)(C)C)C>>O[C@@H]4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F\nO[C@@H]1CC[C@H]([C@@H](C2=C1N=CC=C2)NC(OC(C)(C)C)=O)C3=C(C(F)=CC=C3)F>>O=C4CC[C@H]([C@@H](C5=C4N=CC=C5)NC(OC(C)(C)C)=O)C6=C(C(F)=CC=C6)F",
+    "product": "CC(C)(C)OC(=O)N[C@@H]1c2cccnc2C(=O)CC[C@H]1c1cccc(F)c1F",
+    "length": 7
+  },
+  {
+    "index": 24,
+    "route": "CC1=CC(Cl)=C(C(Cl)=C1)OCCOC2=CC=C(B(O)O)C=C2.CCOC(C3=C(OS(=O)(C(F)(F)F)=O)CCN(C(OC(C)(C)C)=O)C3)=O>>CCOC(C4=C(C5=CC=C(C=C5)OCCOC6=C(C=C(C=C6Cl)C)Cl)CCN(C(OC(C)(C)C)=O)C4)=O\nCCOC(C1=C(C2=CC=C(C=C2)OCCOC3=C(C=C(C=C3Cl)C)Cl)CCN(C(OC(C)(C)C)=O)C1)=O>>CC(C)(OC(N(C[C@@H]4C(OCC)=O)CC[C@H]4C5=CC=C(OCCOC6=C(Cl)C=C(C)C=C6Cl)C=C5)=O)C\nCC(C)(OC(N(C[C@@H]1C(OCC)=O)CC[C@H]1C2=CC=C(OCCOC3=C(Cl)C=C(C)C=C3Cl)C=C2)=O)C>>CC(C)(OC(N(C[C@@H]4C(O)=O)CC[C@H]4C5=CC=C(OCCOC6=C(Cl)C=C(C)C=C6Cl)C=C5)=O)C\nO=CC1=CC(O)=CC(Br)=C1.COCCCl>>O=CC2=CC(OCCOC)=CC(Br)=C2\nO=CC1=CC(OCCOC)=CC(Br)=C1.C#CCOC>>COCC#CC2=CC(C=O)=CC(OCCOC)=C2\nCOCC#CC1=CC(C=O)=CC(OCCOC)=C1.NCC2CC2>>COCC#CC3=CC(CNCC4CC4)=CC(OCCOC)=C3\nCOCC#CC1=CC(CNCC2CC2)=CC(OCCOC)=C1>>COCCCC3=CC(CNCC4CC4)=CC(OCCOC)=C3\nCC(C)(OC(N(C[C@@H]1C(O)=O)CC[C@H]1C2=CC=C(OCCOC3=C(Cl)C=C(C)C=C3Cl)C=C2)=O)C.COCCCC4=CC(CNCC5CC5)=CC(OCCOC)=C4>>COCCCC6=CC(OCCOC)=CC(CN(CC7CC7)C([C@@H]8[C@@H](CCN(C8)C(OC(C)(C)C)=O)C9=CC=C(OCCOC%10=C(Cl)C=C(C)C=C%10Cl)C=C9)=O)=C6\nCOCCCC1=CC(OCCOC)=CC(CN(CC2CC2)C([C@@H]3[C@@H](CCN(C3)C(OC(C)(C)C)=O)C4=CC=C(OCCOC5=C(Cl)C=C(C)C=C5Cl)C=C4)=O)=C1>>COCCCC6=CC(OCCOC)=CC(CN(CC7CC7)C([C@@H]8[C@@H](CCNC8)C9=CC=C(OCCOC%10=C(Cl)C=C(C)C=C%10Cl)C=C9)=O)=C6",
+    "product": "COCCCc1cc(CN(C(=O)[C@H]2CNCC[C@@H]2c2ccc(OCCOc3c(Cl)cc(C)cc3Cl)cc2)C2CC2)cc(OCCOC)c1",
+    "length": 9
+  },
+  {
+    "index": 25,
+    "route": "CC1=CC(Cl)=C(C(Cl)=C1)O.BrC2=CC=C(C=C2)OCCBr>>BrC3=CC=C(OCCOC4=C(C=C(C=C4Cl)C)Cl)C=C3\nBrC1=CC=C(OCCOC2=C(C=C(C=C2Cl)C)Cl)C=C1.COB(OC)OC>>OB(C3=CC=C(OCCOC4=C(C=C(C=C4Cl)C)Cl)C=C3)O\nOB(C1=CC=C(OCCOC2=C(C=C(C=C2Cl)C)Cl)C=C1)O.O=C(N3CC(C(OC)=O)=C(CC3)OS(=O)(C(F)(F)F)=O)OC(C)(C)C>>CC4=CC(Cl)=C(C(Cl)=C4)OCCOC5=CC=C(C=C5)C6=C(CN(CC6)C(OC(C)(C)C)=O)C(OC)=O\nCC1=CC(Cl)=C(C(Cl)=C1)OCCOC2=CC=C(C=C2)C3=C(CN(CC3)C(OC(C)(C)C)=O)C(OC)=O>>CC4=CC(Cl)=C(C(Cl)=C4)OCCOC5=CC=C(C=C5)[C@@H]6[C@H](CN(CC6)C(OC(C)(C)C)=O)C(OC)=O\nCC1=CC(Cl)=C(C(Cl)=C1)OCCOC2=CC=C(C=C2)[C@@H]3[C@H](CN(CC3)C(OC(C)(C)C)=O)C(OC)=O>>CC4=CC(Cl)=C(C(Cl)=C4)OCCOC5=CC=C(C=C5)[C@@H]6[C@H](CN(CC6)C(OC(C)(C)C)=O)C(O)=O\nO=CC1=CC(OCCOC)=CC(Br)=C1.C#CCOC>>COCC#CC2=CC(C=O)=CC(OCCOC)=C2\nCOCC#CC1=CC(C=O)=CC(OCCOC)=C1.NC2CC2>>COCC#CC3=CC(CNC4CC4)=CC(OCCOC)=C3\nCOCC#CC1=CC(CNC2CC2)=CC(OCCOC)=C1>>COCCCC3=CC(OCCOC)=CC(CNC4CC4)=C3\nCOCCCC1=CC(OCCOC)=CC(CNC2CC2)=C1.OC([C@H]3CN(CC[C@@H]3C4=CC=C(OCCOC5=C(Cl)C=C(C)C=C5Cl)C=C4)C(OC(C)(C)C)=O)=O>>ClC(C=C(C=C6Cl)C)=C6OCCOC(C=C7)=CC=C7[C@H](CCN(C8)C(OC(C)(C)C)=O)[C@H]8C(N(C9CC9)CC%10=CC(CCCOC)=CC(OCCOC)=C%10)=O",
+    "product": "COCCCc1cc(CN(C(=O)[C@H]2CN(C(=O)OC(C)(C)C)CC[C@@H]2c2ccc(OCCOc3c(Cl)cc(C)cc3Cl)cc2)C2CC2)cc(OCCOC)c1",
+    "length": 9
+  },
+  {
+    "index": 26,
+    "route": "BrC1=NC(C(OC)=O)=C(C(OC)=O)N1.BrCC#CC>>BrC1=NC(C(OC)=O)=C(C(OC)=O)N1CC#CC\nBrC1=NC(C(OC)=O)=C(C(OC)=O)N1CC#CC.CC(C)C[Al+]CC(C)C.[H-]>>BrC1=NC(C=O)=C(C(OC)=O)N1CC#CC",
+    "product": "CC#CCn1c(Br)nc(C=O)c1C(=O)OC",
+    "length": 2
+  },
+  {
+    "index": 27,
+    "route": "OC1=C(C=C(C=C1)Br)C=O.ClCC(C=P(C2=CC=CC=C2)(C3=CC=CC=C3)C4=CC=CC=C4)=O>>BrC5=CC6=C(C=C5)OCC(C=C6)=O\nBrC1=CC2=C(C=C1)OCC(C=C2)=O.[C]=O.CO>>O=C(C=C3)COC(C=C4)=C3C=C4C(OC)=O\nO=C(C=C1)COC(C=C2)=C1C=C2C(OC)=O.ClC=P(C3=CC=CC=C3)(C4=CC=CC=C4)C5=CC=CC=C5>>O=C(OC)C6=CC7=C(C=C6)OC/C(C=C7)=C\\Cl",
+    "product": "COC(=O)c1ccc2c(c1)C=CC(=CCl)CO2",
+    "length": 3
+  },
+  {
+    "index": 28,
+    "route": "ClC1=CC(N=C=O)=CC=C1.O=C(OCC)C1=NNC2=C1CNCC2>>O=C(OCC)C1=NNC2=C1CN(C(NC3=CC=CC(Cl)=C3)=O)CC2\nO=C(OCC)C1=NNC2=C1CN(C(NC3=CC=CC(Cl)=C3)=O)CC2.[Na+].[OH-]>>OC(C1=NNC2=C1CN(C(NC3=CC=CC(Cl)=C3)=O)CC2)=O\nOC(C1=NNC2=C1CN(C(NC3=CC=CC(Cl)=C3)=O)CC2)=O.OC1CONC1>>O=C(N1CC(O)CO1)C2=NNC3=C2CN(C(NC4=CC=CC(Cl)=C4)=O)CC3\nO=C(N1CC(O)CO1)C2=NNC3=C2CN(C(NC4=CC=CC(Cl)=C4)=O)CC3.FS(F)(F)N(CC)CC>>O=C(N1CC(F)CO1)C2=NN([H])C3=C2CN(C(NC4=CC=CC(Cl)=C4)=O)CC3",
+    "product": "O=C(Nc1cccc(Cl)c1)N1CCc2[nH]nc(C(=O)N3CC(F)CO3)c2C1",
+    "length": 4
+  }
+]

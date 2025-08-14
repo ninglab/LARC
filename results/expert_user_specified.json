@@ -1,0 +1,60 @@
+[
+ {
+  "route": "CCOC(CC(C)=O)=O.CC(/C=C(C(F)(F)F)/C)=O>>CC1=CC(CC(C1)(C(F)(F)F)C)=O\nCC1=CC(CC(C1)(C(F)(F)F)C)=O.O>>CC2=CC(CC(C2=O)(C(F)(F)F)C)=O\nCC1=CC(CC(C1=O)(C(F)(F)F)C)=O.CC(O)C(O)C>>CC2OC3(OC2C)CC(C(C(C)=C3)=O)(C(F)(F)F)C\nCC1OC2(OC1C)CC(C(C(C)=C2)=O)(C(F)(F)F)C.[Li]C#C.NCCN>>CC3OC4(OC3C)CC(C(F)(F)F)(C(C#C)(C(C)=C4)O)C",
+  "length": 4,
+  "time": 632.821,
+  "product": "C#CC1(O)C(C)=CC2(CC1(C)C(F)(F)F)OC(C)C(C)O2",
+  "avoid": "Cc1ccccc1"
+ },
+ {
+  "route": "NC1=CC(Cl)=CC=C1[N+]([O-])=O.CCOC(C(C(C)=O)Cl)=O>>CCOC(/C(Cl)=N/NC2=CC(Cl)=CC=C2N(=O)=O)=O\nCCOC(/C(Cl)=N/NC1=CC(Cl)=CC=C1N(=O)=O)=O.N>>CCOC(/C(N)=N/NC2=CC(Cl)=CC=C2N(=O)=O)=O",
+  "length": 2,
+  "time": 432.419,
+  "product": "CCOC(=O)/C(N)=N/Nc1cc(Cl)ccc1[N+](=O)[O-]",
+  "avoid": "O=[N+]([O-])O"
+ },
+ {
+  "route": "COC1=C(C=C2C(NC(NC2=C1)=O)=O)OC.CC(O[C@@H]3O[C@@H]([C@H]([C@H]3OC(C4=CC=CC=C4)=O)OC(C5=CC=CC=C5)=O)COC(C6=CC=CC=C6)=O)=O>>COC7=C(C=C8C(NC(N([C@H]9[C@@H]([C@@H]([C@H](O9)COC(C%10=CC=CC=C%10)=O)OC(C%11=CC=CC=C%11)=O)OC(C%12=CC=CC=C%12)=O)C8=C7)=O)=O)OC\nCOC1=C(C=C2C(NC(N([C@H]3[C@@H]([C@@H]([C@H](O3)COC(C4=CC=CC=C4)=O)OC(C5=CC=CC=C5)=O)OC(C6=CC=CC=C6)=O)C2=C1)=O)=O)OC>>COC7=C(C=C8C(NC(N([C@H]9[C@@H]([C@@H]([C@H](O9)CO)O)O)C8=C7)=O)=O)OC\nCOC1=C(C=C2C(NC(N([C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)C2=C1)=O)=O)OC.CC(OC)(OC)C>>COC4=C(C=C5C(NC(N([C@H]6[C@@H]([C@@H]([C@H](O6)CO)O)O)C5=C4)=O)=O)OC\n",
+  "length": 3,
+  "time": 1792.486,
+  "product": "COc1cc2c(=O)[nH]c(=O)n([C@@H]3O[C@H](CO)[C@H]4OC(C)(C)O[C@H]43)c2cc1OC",
+  "avoid": "CO",
+  "validation_errors": ["product does not match"]
+ },
+ {
+  "route": "OC1(C(C2=C(C1=O)C=CC=C2)=O)O.CC(C3=CC(O)=CC=C3)C>>CC(C4=CC5=C(C6(C(C7=C(C6(O5)O)C=CC=C7)=O)O)C=C4)C\nCC(C1=CC2=C(C3(C(C4=C(C3(O2)O)C=CC=C4)=O)O)C=C1)C.ClC(C(Cl)=O)=O>>CC(C5=CC6=C(C7(C(C8=C(C7(O6)O)C=CC=C8)=O)Cl)C=C5)C\nCC(C1=CC2=C(C3(C(C4=C(C3(O2)O)C=CC=C4)=O)Cl)C=C1)C.N>>CC(C5=CC6=C(C7(C(C8=C(C7(O6)O)C=CC=C8)=O)N)C=C5)C\nCC(C1=CC2=C(C3(C(C4=C(C3(O2)O)C=CC=C4)=O)N)C=C1)C.OC(C5=CC(C6=CC=CC=C6)=NN5)=O>>CC(C7=CC8=C(C9(C(C%10=C(C9(O8)O)C=CC=C%10)=O)NC(C%11=CC(C%12=CC=CC=C%12)=NN%11)=O)C=C7)C",
+  "length": 4,
+  "time": 679.395,
+  "product": "CC(C)c1ccc2c(c1)OC1(O)c3ccccc3C(=O)C21NC(=O)c1cc(-c2ccccc2)n[nH]1",
+  "avoid": "Oc1ccccc1"
+ },
+ {
+  "route": "OC1=C(Cl)C=C(C)C=C1Cl.ClCCCl>>ClC2=CC(C)=CC(Cl)=C2OCCCl\nClC1=CC(C)=CC(Cl)=C1OCCCl.OC2=CC=C(Br)C=C2>>ClC3=CC(C)=CC(Cl)=C3OCCOC4=CC=C(Br)C=C4\nClC1=CC(C)=CC(Cl)=C1OCCOC2=CC=C(Br)C=C2.COB(OC)OC>>ClC3=CC(C)=CC(Cl)=C3OCCOC4=CC=C(B(O)O)C=C4\nCOCCOC1=CC(Br)=CC(C=O)=C1.COCC=C>>COCCCC2=CC(OCCOC)=CC(C=O)=C2\nCOCCCC1=CC(OCCOC)=CC(C=O)=C1.NC2CC2>>COCCCC3=CC(OCCOC)=CC(CNC4CC4)=C3\nCCOC(C1=C(OS(=O)(C(F)(F)F)=O)CCN(C(OC(C)(C)C)=O)C1)=O.ClC2=CC(C)=CC(Cl)=C2OCCOC3=CC=C(B(O)O)C=C3>>COC(C4=C(C5=CC=C(C=C5)OCCOC6=C(Cl)C=C(C)C=C6Cl)CCN(C(OC(C)(C)C)=O)C4)=O\nCOC(C1=C(C2=CC=C(C=C2)OCCOC3=C(Cl)C=C(C)C=C3Cl)CCN(C(OC(C)(C)C)=O)C1)=O>>COC([C@H]4CN(C(OC(C)(C)C)=O)CC[C@@H]4C5=CC=C(C=C5)OCCOC6=C(Cl)C=C(C)C=C6Cl)=O\nCOC([C@H]1CN(C(OC(C)(C)C)=O)CC[C@@H]1C2=CC=C(C=C2)OCCOC3=C(Cl)C=C(C)C=C3Cl)=O.COCCCC4=CC(OCCOC)=CC(CNC5CC5)=C4>>O=C([C@H]6CN(C(OC(C)(C)C)=O)CC[C@@H]6C7=CC=C(C=C7)OCCOC8=C(Cl)C=C(C)C=C8Cl)N(CC9=CC(CCCOC)=CC(OCCOC)=C9)C%10CC%10\nO=C([C@H]1CN(C(OC(C)(C)C)=O)CC[C@@H]1C2=CC=C(C=C2)OCCOC3=C(Cl)C=C(C)C=C3Cl)N(CC4=CC(CCCOC)=CC(OCCOC)=C4)C5CC5>>O=C([C@H]6CNCC[C@@H]6C7=CC=C(C=C7)OCCOC8=C(Cl)C=C(C)C=C8Cl)N(CC9=CC(CCCOC)=CC(OCCOC)=C9)C%10CC%10",
+  "length": 9,
+  "time": 3593.004,
+  "product": "COCCCc1cc(CN(C(=O)[C@H]2CNCC[C@@H]2c2ccc(OCCOc3c(Cl)cc(C)cc3Cl)cc2)C2CC2)cc(OCCOC)c1",
+  "avoid": "CCCCCC"
+ },
+ {
+  "route": "C[C@H]1CN(S(=O)(O1)=O)C(OC(C)(C)C)=O.CCOC(C2=CC3=CC(O)=CC=C3N2)=O>>C[C@@H]4CNC(C5=CC6=C(N45)C=CC(O)=C6)=O\nC[C@@H]1CNC(C2=CC3=C(N12)C=CC(O)=C3)=O.OCCCN4CCCCC4>>C[C@@H]5CNC(C6=CC7=C(N56)C=CC(OCCCN8CCCCC8)=C7)=O\n",
+  "length": 2,
+  "time": 920.912,
+  "product": "C[C@@H]1CNC(=O)c2cc3cc(OCCCN4CCCCC4)ccc3n21",
+  "avoid": "COB(OC)OC"
+ },
+ {
+  "route": "NC1=C(C=CC(Br)=C1)I.C#CCCO[Si](C2=CC=CC=C2)(C(C)(C)C)C3=CC=CC=C3>>NC4=C(C#CCCO[Si](C5=CC=CC=C5)(C(C)(C)C)C6=CC=CC=C6)C=CC(Br)=C4\nNC1=C(C#CCCO[Si](C2=CC=CC=C2)(C(C)(C)C)C3=CC=CC=C3)C=CC(Br)=C1.O=NO[Na]>>BrC4=CC(N=NC(CCO[Si](C5=CC=CC=C5)(C(C)(C)C)C6=CC=CC=C6)=C7O)=C7C=C4\nBrC1=CC(N=NC(CCO[Si](C2=CC=CC=C2)(C(C)(C)C)C3=CC=CC=C3)=C4O)=C4C=C1>>OCCC5=C(O)C(C=CC(Br)=C6)=C6N=N5\nOCCC1=C(O)C(C=CC(Br)=C2)=C2N=N1>>O=CCC3=C(O)C(C=CC(Br)=C4)=C4N=N3\nO=CCC1=C(O)C(C=CC(Br)=C2)=C2N=N1.N3CCCC3>>BrC4=CC(N=NC(CCN5CCCC5)=C6O)=C6C=C4",
+  "length": 5,
+  "time": 2070.983,
+  "product": "C[C@@H]1CCCN1CCc1nnc2cc(Br)ccc2c1O",
+  "avoid": "C=C[Sn](CCCC)(CCCC)CCCC",
+  "validation_errors": ["product does not match", "purchasability issue"]
+ },
+ {
+  "route": "CCOC(NC1=CC=C2C(CCCCC2=O)=C1)=O.CC(NC[C@H](OC(C)=O)CCl)=O>>CC(NC[C@H]3CN(C4=CC=C5C(CCCCC5=O)=C4)C(O3)=O)=O\nCC(NC[C@H]1CN(C2=CC=C3C(CCCCC3=O)=C2)C(O1)=O)=O.CC(C)C(OC(C(C)C)=O)=O>>CC(C(C4CCCC5=C(C4=O)C=CC(N6C[C@@H](OC6=O)CNC(C)=O)=C5)=O)C\nCC(C(C1CCCC2=C(C1=O)C=CC(N3C[C@@H](OC3=O)CNC(C)=O)=C2)=O)C.NN>>CC(C4=NNC5=C4CCCC6=C5C=CC(N7C[C@@H](OC7=O)CNC(C)=O)=C6)C",
+  "length": 3,
+  "time": 664.101,
+  "product": "CC(=O)NC[C@H]1CN(c2ccc3c(c2)CCCc2c(C(C)C)n[nH]c2-3)C(=O)O1",
+  "avoid": "O=C(Cl)Cl"
+ }
+]
