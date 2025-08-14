@@ -55,7 +55,9 @@ docker run -p 8501:8501 -d frazierbaker/larc
 cd ./planners/MEEA && streamlit run app.py
 ```
 
-3. Add your API tokens to the UI, and follow the instructions there.
+3. Navigate to http://localhost:8501/
+
+4. Add your API tokens to the UI, specify your target molecule and constraint in the form, and run LARC.
 
 ## Running LARC-CLI
 
