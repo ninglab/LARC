@@ -1,5 +1,5 @@
 # LARC
-Language Agent for Retrosynthesis under Constraints
+A Language Agentic framework for Retrosynthesis planning under Constraints
 
 ## Installation and Setup
 
